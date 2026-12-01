@@ -1,21 +1,189 @@
 {
-  "atualizado_em": "2026-12-01T13:17:15.398Z",
-  "total_sessoes": 1,
-  "total_candidatos": 0,
+  "atualizado_em": "2026-12-01T13:23:56.903Z",
+  "total_sessoes": 3,
+  "total_candidatos": 9,
   "sessoes": [
     {
-      "id": "S17",
+      "id": "S01",
       "dia": 1,
-      "ini": "13:40",
-      "fim": "14:20",
+      "ini": "09:40",
+      "fim": "10:00",
+      "palcos": [
+        1,
+        2,
+        3
+      ],
+      "formato": "magna",
+      "pilar": "Liderança",
+      "titulo": "Marca que inova, líder que inspira: o caminho da liderança que une identidade e inovação",
+      "vagas": 1,
+      "candidatos": [
+        {
+          "id": "S01__thais-perez",
+          "nome": "Thaís Perez",
+          "cargo": "Controller",
+          "empresa": "Abbott",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/thaisperezrodrigues/pt",
+          "instagram": "",
+          "aderencia": 90,
+          "justificativa": "Experiência em liderança e finanças, além de ser mentora de carreira, o que se alinha com o tema de liderança que inspira.",
+          "fontes": [
+            "https://br.linkedin.com/in/thaisperezrodrigues/pt"
+          ],
+          "observacao": ""
+        },
+        {
+          "id": "S01__maria-ache-d-escragnolle-taunay",
+          "nome": "Maria Aché d'Escragnolle Taunay",
+          "cargo": "Consultora especializada em Liderança",
+          "empresa": "Aché",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/mariaach%C3%A9descragnolletaunay",
+          "instagram": "",
+          "aderencia": 85,
+          "justificativa": "Consultora em liderança e cultura organizacional, com experiência em transformar equipes e organizações, alinhando-se ao tema de inovação e identidade.",
+          "fontes": [
+            "https://br.linkedin.com/in/mariaach%C3%A9descragnolletaunay"
+          ],
+          "observacao": ""
+        },
+        {
+          "id": "S01__lorice-scalise",
+          "nome": "Lorice Scalise",
+          "cargo": "Presidente da Roche Farma Brasil",
+          "empresa": "Roche",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/loricescalise",
+          "instagram": "",
+          "aderencia": 80,
+          "justificativa": "Como presidente da Roche, possui ampla experiência em liderança e inovação no setor farmacêutico, sendo uma voz respeitada no tema.",
+          "fontes": [
+            "https://br.linkedin.com/in/loricescalise"
+          ],
+          "observacao": ""
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "dia": 1,
+      "ini": "10:00",
+      "fim": "10:20",
       "palcos": [
         1
       ],
-      "formato": "mesa",
-      "pilar": "Força de Vendas",
-      "titulo": "Um CRM, vários modelos: tecnologia que sustenta diferentes formatos de organização comercial",
-      "vagas": 3,
-      "candidatos": []
+      "formato": "palestra",
+      "pilar": "Liderança",
+      "titulo": "Líderes sob medida: IA, sucessão e trilhas de carreira para formar a próxima geração",
+      "vagas": 1,
+      "candidatos": [
+        {
+          "id": "S02__daniela-panagassi",
+          "nome": "Daniela Panagassi",
+          "cargo": "CHRO | TOP 10 CHRO Latam GRH",
+          "empresa": "Eurofarma",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/daniela-panagassi-49657040",
+          "instagram": "",
+          "aderencia": 90,
+          "justificativa": "Experiência em sucessão e desenvolvimento de liderança, alinhada aos objetivos de negócios da Eurofarma.",
+          "fontes": [
+            "https://br.linkedin.com/in/daniela-panagassi-49657040"
+          ],
+          "observacao": ""
+        },
+        {
+          "id": "S02__vanessa-lazaro",
+          "nome": "Vanessa Lazaro",
+          "cargo": "National Sales Manager Oncology",
+          "empresa": "AstraZeneca",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/vanessa-lazaro-6aa28a37",
+          "instagram": "",
+          "aderencia": 85,
+          "justificativa": "Foco em desenvolvimento de pessoas e planos de sucessão, contribuindo para a força da equipe na AstraZeneca.",
+          "fontes": [
+            "https://br.linkedin.com/in/vanessa-lazaro-6aa28a37"
+          ],
+          "observacao": ""
+        },
+        {
+          "id": "S02__juliana-marroni",
+          "nome": "Juliana Marroni",
+          "cargo": "Sales Manager",
+          "empresa": "Johnson & Johnson",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/juliana-marroni-34794333",
+          "instagram": "",
+          "aderencia": 80,
+          "justificativa": "Executiva com sólida trajetória em liderança comercial e desenvolvimento de equipes na Johnson & Johnson.",
+          "fontes": [
+            "https://br.linkedin.com/in/juliana-marroni-34794333"
+          ],
+          "observacao": ""
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "dia": 1,
+      "ini": "10:00",
+      "fim": "10:20",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "RH",
+      "titulo": "Talentos num só lugar: plataformas integradas para modernizar o RH",
+      "vagas": 1,
+      "candidatos": [
+        {
+          "id": "S03__caroline-rosa",
+          "nome": "Caroline Rosa",
+          "cargo": "Human Resources | HRBP | DHO | T&D",
+          "empresa": "Abbott",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/carolines-rosa",
+          "instagram": "",
+          "aderencia": 90,
+          "justificativa": "Experiência em gestão de talentos e desenvolvimento de equipes, com foco em cultura e engajamento.",
+          "fontes": [
+            "https://br.linkedin.com/in/carolines-rosa"
+          ],
+          "observacao": ""
+        },
+        {
+          "id": "S03__daniela-panagassi",
+          "nome": "Daniela Panagassi",
+          "cargo": "CHRO | TOP 10 CHRO Latam GRH",
+          "empresa": "Eurofarma",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/daniela-panagassi-49657040",
+          "instagram": "",
+          "aderencia": 85,
+          "justificativa": "Responsável pela implementação de estratégias inovadoras em gestão de talentos e práticas de RH.",
+          "fontes": [
+            "https://br.linkedin.com/in/daniela-panagassi-49657040"
+          ],
+          "observacao": ""
+        },
+        {
+          "id": "S03__nabilla-bodick",
+          "nome": "Nábilla Bodick",
+          "cargo": "HRBP Manufacturing & Supply Chain",
+          "empresa": "Boehringer Ingelheim",
+          "associada": true,
+          "linkedin": "https://br.linkedin.com/in/nabillabodick",
+          "instagram": "",
+          "aderencia": 80,
+          "justificativa": "Atuação em gestão de talentos e efetividade organizacional, com foco em desenvolvimento de líderes.",
+          "fontes": [
+            "https://br.linkedin.com/in/nabillabodick"
+          ],
+          "observacao": ""
+        }
+      ]
     }
   ]
 }
