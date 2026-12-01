@@ -1,22 +1,20 @@
 {
-  "atualizado_em": "2026-12-01T13:13:24.783Z",
+  "atualizado_em": "2026-12-01T13:17:15.398Z",
   "total_sessoes": 1,
   "total_candidatos": 0,
   "sessoes": [
     {
-      "id": "S01",
+      "id": "S17",
       "dia": 1,
-      "ini": "09:40",
-      "fim": "10:00",
+      "ini": "13:40",
+      "fim": "14:20",
       "palcos": [
-        1,
-        2,
-        3
+        1
       ],
-      "formato": "magna",
-      "pilar": "Liderança",
-      "titulo": "Marca que inova, líder que inspira: o caminho da liderança que une identidade e inovação",
-      "vagas": 1,
+      "formato": "mesa",
+      "pilar": "Força de Vendas",
+      "titulo": "Um CRM, vários modelos: tecnologia que sustenta diferentes formatos de organização comercial",
+      "vagas": 3,
       "candidatos": []
     }
   ]
