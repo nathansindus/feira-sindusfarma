@@ -1,0 +1,635 @@
+{
+  "atualizado_em": "2026-12-01",
+  "sessoes": [
+    {
+      "id": "S01",
+      "dia": 1,
+      "ini": "09:40",
+      "fim": "10:00",
+      "palcos": [
+        1,
+        2,
+        3
+      ],
+      "formato": "magna",
+      "pilar": "Liderança",
+      "titulo": "Marca que inova, líder que inspira: o caminho da liderança que une identidade e inovação",
+      "vagas": 1
+    },
+    {
+      "id": "S02",
+      "dia": 1,
+      "ini": "10:00",
+      "fim": "10:20",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Liderança",
+      "titulo": "Líderes sob medida: IA, sucessão e trilhas de carreira para formar a próxima geração",
+      "vagas": 1
+    },
+    {
+      "id": "S03",
+      "dia": 1,
+      "ini": "10:00",
+      "fim": "10:20",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "RH",
+      "titulo": "Talentos num só lugar: plataformas integradas para modernizar o RH",
+      "vagas": 1
+    },
+    {
+      "id": "S04",
+      "dia": 1,
+      "ini": "10:00",
+      "fim": "10:20",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Força de Vendas",
+      "titulo": "Todos os caminhos levam ao cliente: a virada digital dos canais de vendas",
+      "vagas": 1
+    },
+    {
+      "id": "S05",
+      "dia": 1,
+      "ini": "10:20",
+      "fim": "10:40",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "RH",
+      "titulo": "RH com inteligência: IA e transformação digital para gerir desempenho de verdade",
+      "vagas": 1
+    },
+    {
+      "id": "S06",
+      "dia": 1,
+      "ini": "10:20",
+      "fim": "10:40",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "Pesquisa Clínica",
+      "titulo": "Do protocolo ao registro: a tecnologia que organiza (e acelera) a pesquisa clínica",
+      "vagas": 1
+    },
+    {
+      "id": "S07",
+      "dia": 1,
+      "ini": "10:20",
+      "fim": "10:40",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Liderança",
+      "titulo": "Compliance no piloto automático: menos burocracia, mais conformidade",
+      "vagas": 1
+    },
+    {
+      "id": "S08",
+      "dia": 1,
+      "ini": "10:40",
+      "fim": "11:20",
+      "palcos": [
+        1
+      ],
+      "formato": "mesa",
+      "pilar": "Força de Vendas",
+      "titulo": "Treinar é vender: automação do treinamento e transição de carreira entre campo e time interno",
+      "vagas": 3
+    },
+    {
+      "id": "S09",
+      "dia": 1,
+      "ini": "10:40",
+      "fim": "11:20",
+      "palcos": [
+        2
+      ],
+      "formato": "mesa",
+      "pilar": "Liderança",
+      "titulo": "Home office em debate: ganho ou freio para o desenvolvimento profissional?",
+      "vagas": 3
+    },
+    {
+      "id": "S10",
+      "dia": 1,
+      "ini": "10:40",
+      "fim": "11:20",
+      "palcos": [
+        3
+      ],
+      "formato": "mesa",
+      "pilar": "RH",
+      "titulo": "Diversidade que converte: inclusão como diferencial competitivo no pós-pandemia",
+      "vagas": 3
+    },
+    {
+      "id": "S11",
+      "dia": 1,
+      "ini": "11:20",
+      "fim": "11:40",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Liderança",
+      "titulo": "Da bancada ao paciente: vencendo a corrida do go-to-market",
+      "vagas": 1
+    },
+    {
+      "id": "S12",
+      "dia": 1,
+      "ini": "11:20",
+      "fim": "11:40",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "RH",
+      "titulo": "Benefícios sem planilha: gestão integrada e tecnologia para um RH que entrega",
+      "vagas": 1
+    },
+    {
+      "id": "S13",
+      "dia": 1,
+      "ini": "11:20",
+      "fim": "11:40",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Força de Vendas",
+      "titulo": "Do face to face ao omnichannel: como engajar o novo médico e fidelizar sem perder produtividade",
+      "vagas": 1
+    },
+    {
+      "id": "S14",
+      "dia": 1,
+      "ini": "11:40",
+      "fim": "12:00",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Força de Vendas",
+      "titulo": "Relacionamento 24 horas: automação do contato com o cliente nos canais digitais",
+      "vagas": 1
+    },
+    {
+      "id": "S15",
+      "dia": 1,
+      "ini": "11:40",
+      "fim": "12:00",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "Fábrica",
+      "titulo": "A logística farmacêutica do futuro: modernizar a infraestrutura sem perder o controle",
+      "vagas": 1
+    },
+    {
+      "id": "S16",
+      "dia": 1,
+      "ini": "11:40",
+      "fim": "12:00",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Financeiro",
+      "titulo": "Quanto custa realmente produzir um medicamento? Custo por produto, lote e linha — e o que a reforma tributária muda na conta",
+      "vagas": 1
+    },
+    {
+      "id": "S17",
+      "dia": 1,
+      "ini": "13:40",
+      "fim": "14:20",
+      "palcos": [
+        1
+      ],
+      "formato": "mesa",
+      "pilar": "Força de Vendas",
+      "titulo": "Um CRM, vários modelos: tecnologia que sustenta diferentes formatos de organização comercial",
+      "vagas": 3
+    },
+    {
+      "id": "S18",
+      "dia": 1,
+      "ini": "13:40",
+      "fim": "14:20",
+      "palcos": [
+        2
+      ],
+      "formato": "mesa",
+      "pilar": "Liderança",
+      "titulo": "Na mesa do conselho: governança e diversidade que viram vantagem competitiva",
+      "vagas": 3
+    },
+    {
+      "id": "S19",
+      "dia": 1,
+      "ini": "13:40",
+      "fim": "14:20",
+      "palcos": [
+        3
+      ],
+      "formato": "mesa",
+      "pilar": "Financeiro",
+      "titulo": "Fluxo de caixa inteligente: antecipar riscos, gerir recebíveis e preparar o caixa para split payment e duplicata escritural",
+      "vagas": 3
+    },
+    {
+      "id": "S20",
+      "dia": 1,
+      "ini": "14:20",
+      "fim": "14:40",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Financeiro",
+      "titulo": "Compras inteligentes: oportunidades escondidas de redução de custos e a negociação do reajuste do fornecedor com créditos tributários",
+      "vagas": 1
+    },
+    {
+      "id": "S21",
+      "dia": 1,
+      "ini": "14:20",
+      "fim": "14:40",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "Força de Vendas",
+      "titulo": "Do lead ao fechamento: marketing digital, CRM e publicidade na força de vendas",
+      "vagas": 1
+    },
+    {
+      "id": "S22",
+      "dia": 1,
+      "ini": "14:20",
+      "fim": "14:40",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Pesquisa Clínica",
+      "titulo": "Pesquisa clínica dá retorno? ROI e posicionamento de marca na ponta do lápis",
+      "vagas": 1
+    },
+    {
+      "id": "S23",
+      "dia": 1,
+      "ini": "15:40",
+      "fim": "16:00",
+      "palcos": [
+        1,
+        2,
+        3
+      ],
+      "formato": "magna",
+      "pilar": "RH",
+      "titulo": "Benefício sob medida: programas de bem-estar que as pessoas realmente usam",
+      "vagas": 1
+    },
+    {
+      "id": "S24",
+      "dia": 2,
+      "ini": "09:20",
+      "fim": "09:40",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Liderança",
+      "titulo": "Retenção na prática: o que líderes de farmacêuticas fazem para segurar quem importa",
+      "vagas": 1
+    },
+    {
+      "id": "S25",
+      "dia": 2,
+      "ini": "09:20",
+      "fim": "09:40",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "RH",
+      "titulo": "Feedback contínuo na prática: plataformas, rituais e gestores preparados",
+      "vagas": 1
+    },
+    {
+      "id": "S26",
+      "dia": 2,
+      "ini": "09:20",
+      "fim": "09:40",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Força de Vendas",
+      "titulo": "Canais digitais para empresas menores: por onde começar a transformação",
+      "vagas": 1
+    },
+    {
+      "id": "S27",
+      "dia": 2,
+      "ini": "09:40",
+      "fim": "10:20",
+      "palcos": [
+        1
+      ],
+      "formato": "mesa",
+      "pilar": "RH",
+      "titulo": "IA no RH sem armadilhas: privacidade, vieses e decisões que seguem humanas",
+      "vagas": 3
+    },
+    {
+      "id": "S28",
+      "dia": 2,
+      "ini": "09:40",
+      "fim": "10:20",
+      "palcos": [
+        2
+      ],
+      "formato": "mesa",
+      "pilar": "Força de Vendas",
+      "titulo": "O novo médico quer o quê? Conteúdo e engajamento no relacionamento omnichannel",
+      "vagas": 3
+    },
+    {
+      "id": "S29",
+      "dia": 2,
+      "ini": "09:40",
+      "fim": "10:20",
+      "palcos": [
+        3
+      ],
+      "formato": "mesa",
+      "pilar": "Liderança",
+      "titulo": "Sucessão sem sobressaltos: mapear, preparar e reter o próximo líder",
+      "vagas": 3
+    },
+    {
+      "id": "S30",
+      "dia": 2,
+      "ini": "10:20",
+      "fim": "10:40",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Força de Vendas",
+      "titulo": "Treinamento que a equipe usa: automação, trilhas e acompanhamento",
+      "vagas": 1
+    },
+    {
+      "id": "S31",
+      "dia": 2,
+      "ini": "10:20",
+      "fim": "10:40",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "Liderança",
+      "titulo": "Clima que vira ação: lendo o engajamento antes da demissão",
+      "vagas": 1
+    },
+    {
+      "id": "S32",
+      "dia": 2,
+      "ini": "10:20",
+      "fim": "10:40",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "RH",
+      "titulo": "Contratar 50+ e pessoas com deficiência: recrutamento inclusivo que funciona",
+      "vagas": 1
+    },
+    {
+      "id": "S33",
+      "dia": 2,
+      "ini": "10:40",
+      "fim": "11:00",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Liderança",
+      "titulo": "Impacto que se prova: como medir e mostrar resultado social com transparência",
+      "vagas": 1
+    },
+    {
+      "id": "S34",
+      "dia": 2,
+      "ini": "10:40",
+      "fim": "11:00",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "RH",
+      "titulo": "Benefício que retém: personalizar o pacote sem estourar o orçamento",
+      "vagas": 1
+    },
+    {
+      "id": "S35",
+      "dia": 2,
+      "ini": "10:40",
+      "fim": "11:00",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Fábrica",
+      "titulo": "Dashboards que juntam produção, qualidade e manutenção",
+      "vagas": 1
+    },
+    {
+      "id": "S36",
+      "dia": 2,
+      "ini": "11:00",
+      "fim": "11:40",
+      "palcos": [
+        1
+      ],
+      "formato": "mesa",
+      "pilar": "RH",
+      "titulo": "Bem-estar com dados: como medir uso e resultado dos programas",
+      "vagas": 3
+    },
+    {
+      "id": "S37",
+      "dia": 2,
+      "ini": "11:00",
+      "fim": "11:40",
+      "palcos": [
+        2
+      ],
+      "formato": "mesa",
+      "pilar": "Força de Vendas",
+      "titulo": "Omnichannel sem perder a eficiência territorial: como integrar os canais",
+      "vagas": 3
+    },
+    {
+      "id": "S38",
+      "dia": 2,
+      "ini": "11:00",
+      "fim": "11:40",
+      "palcos": [
+        3
+      ],
+      "formato": "mesa",
+      "pilar": "Liderança",
+      "titulo": "Marca forte, inovação visível: nacionais que unem identidade e novidade",
+      "vagas": 3
+    },
+    {
+      "id": "S39",
+      "dia": 2,
+      "ini": "11:40",
+      "fim": "12:00",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Financeiro",
+      "titulo": "Do fechamento sem planilhas ao relatório pronto: IA e automação nas rotinas financeiras (e capacitação do time)",
+      "vagas": 1
+    },
+    {
+      "id": "S40",
+      "dia": 2,
+      "ini": "11:40",
+      "fim": "12:00",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "Força de Vendas",
+      "titulo": "Sell-out: trade marketing guiado por dados e pesquisa com quem está no balcão",
+      "vagas": 1
+    },
+    {
+      "id": "S41",
+      "dia": 2,
+      "ini": "11:40",
+      "fim": "12:00",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Pesquisa Clínica",
+      "titulo": "Achar o paciente certo: plataformas de recrutamento e gestão em oncologia e SNC",
+      "vagas": 1
+    },
+    {
+      "id": "S42",
+      "dia": 2,
+      "ini": "13:40",
+      "fim": "14:20",
+      "palcos": [
+        1
+      ],
+      "formato": "mesa",
+      "pilar": "RH",
+      "titulo": "Carreira técnica e sucessão: trilhas que seguram especialistas",
+      "vagas": 3
+    },
+    {
+      "id": "S43",
+      "dia": 2,
+      "ini": "13:40",
+      "fim": "14:20",
+      "palcos": [
+        2
+      ],
+      "formato": "mesa",
+      "pilar": "Pesquisa Clínica",
+      "titulo": "IA na pesquisa clínica sem dor de cabeça regulatória: dados, LGPD/ANVISA",
+      "vagas": 3
+    },
+    {
+      "id": "S44",
+      "dia": 2,
+      "ini": "13:40",
+      "fim": "14:20",
+      "palcos": [
+        3
+      ],
+      "formato": "mesa",
+      "pilar": "Fábrica",
+      "titulo": "Fábrica conectada, com regra farmacêutica: sistemas, conectividade e IoT sob medida para o setor",
+      "vagas": 3
+    },
+    {
+      "id": "S45",
+      "dia": 2,
+      "ini": "14:20",
+      "fim": "14:40",
+      "palcos": [
+        1
+      ],
+      "formato": "palestra",
+      "pilar": "Financeiro",
+      "titulo": "ERP, MES e compliance prontos para a nova rotina: split payment, duplicata escritural e as novas obrigações financeiras",
+      "vagas": 1
+    },
+    {
+      "id": "S46",
+      "dia": 2,
+      "ini": "14:20",
+      "fim": "14:40",
+      "palcos": [
+        2
+      ],
+      "formato": "palestra",
+      "pilar": "Fábrica",
+      "titulo": "Indústria 4.0 passo a passo: como implementar em fases e provar o retorno a cada etapa",
+      "vagas": 1
+    },
+    {
+      "id": "S47",
+      "dia": 2,
+      "ini": "14:20",
+      "fim": "14:40",
+      "palcos": [
+        3
+      ],
+      "formato": "palestra",
+      "pilar": "Pesquisa Clínica",
+      "titulo": "Escolhendo a plataforma de gestão de estudos: critérios e desafios",
+      "vagas": 1
+    },
+    {
+      "id": "S48",
+      "dia": 2,
+      "ini": "15:40",
+      "fim": "16:00",
+      "palcos": [
+        1,
+        2,
+        3
+      ],
+      "formato": "magna",
+      "pilar": "RH",
+      "titulo": "Quando a mente pede pausa: burnout, saúde mental e o custo oculto do absenteísmo",
+      "vagas": 1
+    }
+  ]
+}
