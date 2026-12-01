@@ -4,9 +4,9 @@
 (function () {
   var CFG = {
     // ↓ preencha com o repositório onde ficam palestrantes.json e decisoes.json
-    githubRaw: 'https://raw.githubusercontent.com/nathansindus/COLE_AQUI_O_REPOSITORIO/main/',
+    githubRaw: 'https://raw.githubusercontent.com/nathansindus/feira-sindusfarma/main/',
     // ↓ URL de produção do webhook do n8n (fluxo "Decisões de palestrantes")
-    webhook: 'COLE_AQUI_A_URL_DO_WEBHOOK_N8N',
+    webhook: 'https://gibs-sindusfarma.app.n8n.cloud/webhook/2d205f8f-1267-4e61-b216-4b96f7bb0766',
     chave: 'nexus-palestrantes'   // enviada no header X-Nexus-Key (confira no n8n)
   };
   var PILARES = [
